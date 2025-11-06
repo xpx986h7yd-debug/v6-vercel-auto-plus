@@ -1,0 +1,21 @@
+Domaine: nightvisionclub.com
+================================
+
+1) SPF (TXT)
+Host/Nom: @
+Valeur: "v=spf1 include:_spf.perfora.net include:_spf.kundenserver.de ~all"
+TTL: 1h
+
+2) DKIM (TXT)
+Host/Nom: mail._domainkey
+Valeur: "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwx74kLgZ9kr5ekixY7oy1DYUrrBWpUFsbyGi8SAXi5mPdHlaGVAstwkV7UrMYJXfb7l1ZCg2qWOJ9dug2Hv7xaXjCooW/ZMYyAGfpTr6fy/PXsMhusfkx2EV4mHIFGXZK4ldKiaWfrM8Z8YohjMvrmM5KAG2U3iLdhHZCDFkjh50c2r8QY9Kc9W39BWRkwyATI2nnDu+EiciguSyP2Y2YpjZ6lddWypPBYS9G9ApGzQncSSdSqfjGKs8J7cOsHSx7eIzR1lAT8KVjefaPTiVghjDarjLHPJLgI7EQ7jIhPq8LPP5f8ZLxSBsShFbHenqe/JAibHUvYPzPiM6x7Cn0QIDAQAB"
+TTL: 1h
+
+3) DMARC (TXT)
+Host/Nom: _dmarc
+Valeur (mode observation): "v=DMARC1; p=none; rua=mailto:dmarc@nightvisionclub.com; fo=1"
+TTL: 1h
+
+Notes:
+- DKIM: collez exactement la valeur entre guillemets (sans espaces ni retours à la ligne supplémentaires).
+- DMARC: commencez avec p=none pendant 7–14 jours, puis passez à p=quarantine ou p=reject.
